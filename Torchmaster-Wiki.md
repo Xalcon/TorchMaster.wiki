@@ -5,7 +5,7 @@ As of version 1.3 (not yet released), torchmaster includes a burned out torch: t
 Adding a crafting recipe is easily done through craft tweaker, though.
 
 To light the Torch, Torchmaster supports any (and multiple) item(s) to be used as a lighter for an unlit torch.
-Those items need to be configured in the config using the registryname of the item. Be default, the minecraft flint and steel can be used to light the torch.
+Those items need to be configured in the config using the registryname of the item. By default, the minecraft flint and steel can be used to light the torch.
 
 ### Item use mechanic
 When using the item, the torch will check if its a valid lighter. Afterwards, it will damage the item - if possible. If its a non-damagable item (like a diamond, etc), it will reduce the itemstack by one.
