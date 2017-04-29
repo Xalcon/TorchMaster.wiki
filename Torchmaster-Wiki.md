@@ -1,7 +1,7 @@
 Welcome to the TorchMaster wiki!
 
 ## Using the (re-)light mechanic for unlit torches
-As of version 1.3 (not yet released), torchmaster includes a burned out torch: the **Unlit Mega Torch**. This Torch has no crafting recipe by default, since it is considered a Adventure Map / Modpack feature.
+As of version 1.3 (not yet released), torchmaster includes a burned out torch: the **Unlit Mega Torch**. This Torch has no crafting recipe by default, since it is considered an Adventure Map / Modpack feature.
 Adding a crafting recipe is easily done through craft tweaker, though.
 
 To light the Torch, Torchmaster supports any (and multiple) item(s) to be used as a lighter for an unlit torch.
