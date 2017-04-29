@@ -17,4 +17,6 @@ Here is an example on how to create a lighter item, that uses the minecraft ligh
 > This means, the last action will effectivly only have 5 durability to light the torch. The last 5 durability will reduce the success of lighting the torch to 33%! (5 / 15: 0.33)
 ```
 val lighter = <minecraft:flint_and_steel>.withTag({"tm:lighter": {"amount": 15}};
+# now create the recipe with the lighter item
+recipes.addShaped(lighter , [[minecraft:flint, minecraft:iron_ingot], [minecraft:flint, minecraft:iron_ingot]]);
 ```
