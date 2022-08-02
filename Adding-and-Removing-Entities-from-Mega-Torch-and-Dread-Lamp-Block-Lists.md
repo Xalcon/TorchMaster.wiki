@@ -11,6 +11,8 @@ To change the blocking list for one of the Torchmaster Lights, you first need to
 Simply look at the entity, press the `F3` Key and note the `Target Entity` on the bottom right. The first entry is the its entity id.
 For example, the Stray in Minecraft uses the Entity Type ID `minecraft:stray`
 ![image](https://user-images.githubusercontent.com/5042450/182315185-d3897736-0a11-44cf-ad56-66a4ee301d2a.png)
+Modded entities generally use their `mod id` in front of the name, i.e. `quark:stoneling`
+![image](https://user-images.githubusercontent.com/5042450/182320429-92d2ffb5-1ca4-4017-9041-a667e63e6c47.png)
 
 ## Adding or Removing the Entity from/to the Block List
 Blocklist configuration is currently done via the `torchmaster.toml` configuration (in later versions the file may be called `torchmaster-common.toml`) and resides in the `config` directory.
