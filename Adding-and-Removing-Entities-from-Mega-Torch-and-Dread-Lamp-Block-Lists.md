@@ -67,3 +67,8 @@ megaTorchEntityBlockListOverrides = [
   "+quark:stoneling"
 ]
 ```
+
+## Using a graphical config menu mod
+If you use a mod like `Config Menu for Forge`, you will need to drop the double quotes, here is a sample how this could look like:
+![javaw_nlHinIdIEs](https://user-images.githubusercontent.com/5042450/182319383-2ad6f827-08ea-4a03-9d7b-d83202d75e80.gif)
+
